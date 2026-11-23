@@ -1,7 +1,7 @@
 {
   "ten": "tan phuc - AI building",
-  "ngay": "2026-11-21 22:31",
-  "ma": 1795275071,
+  "ngay": "2026-11-23 20:33",
+  "ma": 1795440820,
   "don_vi": "m",
   "tags": [
     {
@@ -32,9 +32,6 @@
       "ten": "S. FOUNDATION"
     },
     {
-      "ten": "S. REBAR"
-    },
-    {
       "ten": "S. SLAB"
     },
     {
@@ -60,21 +57,21 @@
     "min": [
       -0.6034,
       -0.3,
-      -7.607
+      -7.515
     ],
     "max": [
       5.9534,
-      6.37,
+      6.154,
       0.514
     ]
   },
   "so_lieu": {
-    "nut": 11815,
-    "mesh": 925,
-    "vat_lieu": 14,
+    "nut": 3125,
+    "mesh": 193,
+    "vat_lieu": 12,
     "anh": 0,
-    "tam_giac": 41930,
-    "canh": 20310
+    "tam_giac": 7778,
+    "canh": 2243
   },
   "truc": {
     "x": [
@@ -119,12 +116,12 @@
     }
   ],
   "z0": 0.0,
-  "kem_thep": true,
+  "kem_thep": false,
   "nen": "meshopt",
   "anh": "xem-truoc.jpg",
   "muc": {
     "muc": "nhe",
-    "chu": "NHẸ (điện thoại tải 2.4 MB, 42 nghìn tam giác)"
+    "chu": "NHẸ (điện thoại tải 0.7 MB, 8 nghìn tam giác)"
   },
   "ghi_chu": "Bản nháp do AI lập — kỹ sư/KTS có chứng chỉ hành nghề kiểm tra và ký trước khi sử dụng."
 }
