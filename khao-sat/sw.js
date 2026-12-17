@@ -2,7 +2,7 @@
    BAN được dua_len.py thay bằng mã băm nội dung mỗi lần đưa lên, để máy tự lấy bản mới.
    Chỉ giữ mã chương trình; phiếu, ảnh nằm trong bộ nhớ của trang (localStorage, IndexedDB), không qua đây.
    Bản nháp do AI lập — kỹ sư/KTS có chứng chỉ hành nghề kiểm tra và ký trước khi sử dụng. */
-const BAN = 'khao-sat-cd43d1e0cd';
+const BAN = 'khao-sat-a73f29aedf';
 const GOC = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png',
   'https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js',
   'https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js'];
