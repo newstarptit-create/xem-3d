@@ -1,7 +1,7 @@
 {
   "ten": "Nhà thử 02 — cấp 4 mái Thái 9 × 8,6 m",
-  "ngay": "2026-12-18 08:10",
-  "ma": 1797556230,
+  "ngay": "2026-12-18 15:58",
+  "ma": 1797584327,
   "don_vi": "m",
   "tags": [
     {
@@ -138,8 +138,8 @@
   "cao_do": [
     {
       "ten": "Tầng 1",
-      "z": -0.8,
-      "chu": "-0.800"
+      "z": 0.0,
+      "chu": "±0.000"
     }
   ],
   "z0": 0.0,
@@ -7025,7 +7025,7 @@
       "ten": "Dầm DK-1 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.208,
-      "thep": 37.3,
+      "thep": 32.98,
       "vk": 3.12,
       "v3d": 0.208,
       "kl": [
@@ -7051,15 +7051,7 @@
                     162
                   ],
                   [
-                    6467,
-                    162
-                  ],
-                  [
-                    6551,
-                    162
-                  ],
-                  [
-                    7041,
+                    5400,
                     162
                   ]
                 ],
@@ -7081,15 +7073,7 @@
                     38
                   ],
                   [
-                    4971,
-                    38
-                  ],
-                  [
-                    5055,
-                    38
-                  ],
-                  [
-                    5545,
+                    5400,
                     38
                   ]
                 ],
@@ -7303,7 +7287,7 @@
             ]
           }
         ],
-        "kg": 37.3,
+        "kg": 32.98,
         "so_thanh": 4,
         "so_dai": 28,
         "ghi": [
@@ -7313,7 +7297,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -7323,7 +7308,7 @@
       "ten": "Dầm DK-1 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -7341,7 +7326,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -7359,7 +7344,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -7519,7 +7504,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -7529,6 +7514,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -7539,7 +7525,7 @@
       "ten": "Dầm DK-2 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.208,
-      "thep": 37.3,
+      "thep": 32.98,
       "vk": 3.12,
       "v3d": 0.208,
       "kl": [
@@ -7565,15 +7551,7 @@
                     162
                   ],
                   [
-                    6467,
-                    162
-                  ],
-                  [
-                    6551,
-                    162
-                  ],
-                  [
-                    7041,
+                    5400,
                     162
                   ]
                 ],
@@ -7595,15 +7573,7 @@
                     38
                   ],
                   [
-                    4971,
-                    38
-                  ],
-                  [
-                    5055,
-                    38
-                  ],
-                  [
-                    5545,
+                    5400,
                     38
                   ]
                 ],
@@ -7817,7 +7787,7 @@
             ]
           }
         ],
-        "kg": 37.3,
+        "kg": 32.98,
         "so_thanh": 4,
         "so_dai": 28,
         "ghi": [
@@ -7827,7 +7797,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -7837,7 +7808,7 @@
       "ten": "Dầm DK-2 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -7855,7 +7826,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -7873,7 +7844,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -8033,7 +8004,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -8043,6 +8014,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -8053,7 +8025,7 @@
       "ten": "Dầm DK-3 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.208,
-      "thep": 37.3,
+      "thep": 32.98,
       "vk": 3.12,
       "v3d": 0.208,
       "kl": [
@@ -8079,15 +8051,7 @@
                     162
                   ],
                   [
-                    6467,
-                    162
-                  ],
-                  [
-                    6551,
-                    162
-                  ],
-                  [
-                    7041,
+                    5400,
                     162
                   ]
                 ],
@@ -8109,15 +8073,7 @@
                     38
                   ],
                   [
-                    4971,
-                    38
-                  ],
-                  [
-                    5055,
-                    38
-                  ],
-                  [
-                    5545,
+                    5400,
                     38
                   ]
                 ],
@@ -8331,7 +8287,7 @@
             ]
           }
         ],
-        "kg": 37.3,
+        "kg": 32.98,
         "so_thanh": 4,
         "so_dai": 28,
         "ghi": [
@@ -8341,7 +8297,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -8351,7 +8308,7 @@
       "ten": "Dầm DK-3 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -8369,7 +8326,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -8387,7 +8344,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -8547,7 +8504,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -8557,6 +8514,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -8567,7 +8525,7 @@
       "ten": "Dầm DK-A 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -8585,7 +8543,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -8603,7 +8561,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -8763,7 +8721,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -8773,6 +8731,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -8783,7 +8742,7 @@
       "ten": "Dầm DK-A 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 25.86,
+      "thep": 21.54,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -8809,15 +8768,7 @@
                     162
                   ],
                   [
-                    4467,
-                    162
-                  ],
-                  [
-                    4551,
-                    162
-                  ],
-                  [
-                    5041,
+                    3400,
                     162
                   ]
                 ],
@@ -8839,15 +8790,7 @@
                     38
                   ],
                   [
-                    2971,
-                    38
-                  ],
-                  [
-                    3055,
-                    38
-                  ],
-                  [
-                    3545,
+                    3400,
                     38
                   ]
                 ],
@@ -8995,7 +8938,7 @@
             ]
           }
         ],
-        "kg": 25.86,
+        "kg": 21.54,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -9005,7 +8948,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -9015,7 +8959,7 @@
       "ten": "Dầm DK-B 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -9033,7 +8977,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -9051,7 +8995,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -9211,7 +9155,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -9221,6 +9165,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối C1-B4 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 112 + bẻ 85 + quay ngang 293 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-B1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -9231,7 +9176,7 @@
       "ten": "Dầm DK-B 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 21.55,
+      "thep": 19.17,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -9249,19 +9194,11 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
-                    4467,
-                    162
-                  ],
-                  [
-                    4551,
-                    162
-                  ],
-                  [
-                    5041,
+                    3400,
                     162
                   ]
                 ],
@@ -9271,19 +9208,11 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
-                    2971,
-                    38
-                  ],
-                  [
-                    3055,
-                    38
-                  ],
-                  [
-                    3545,
+                    3400,
                     38
                   ]
                 ],
@@ -9431,7 +9360,7 @@
             ]
           }
         ],
-        "kg": 21.55,
+        "kg": 19.17,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -9441,7 +9370,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-
+          "Gối C1-B4 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 112 + bẻ 85 + quay ngang 293 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-B1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -9451,7 +9381,7 @@
       "ten": "Dầm DK-C 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -9469,7 +9399,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -9487,7 +9417,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -9647,7 +9577,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -9657,6 +9587,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -9667,7 +9598,7 @@
       "ten": "Dầm DK-C 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 25.86,
+      "thep": 21.54,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -9693,15 +9624,7 @@
                     162
                   ],
                   [
-                    4467,
-                    162
-                  ],
-                  [
-                    4551,
-                    162
-                  ],
-                  [
-                    5041,
+                    3400,
                     162
                   ]
                 ],
@@ -9723,15 +9646,7 @@
                     38
                   ],
                   [
-                    2971,
-                    38
-                  ],
-                  [
-                    3055,
-                    38
-                  ],
-                  [
-                    3545,
+                    3400,
                     38
                   ]
                 ],
@@ -9879,7 +9794,7 @@
             ]
           }
         ],
-        "kg": 25.86,
+        "kg": 21.54,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -9889,7 +9804,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -10085,7 +10001,7 @@
       "ten": "Dầm DK-B 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.06,
-      "thep": 16.35,
+      "thep": 12.03,
       "vk": 0.9,
       "v3d": 0.06,
       "kl": [
@@ -10111,15 +10027,7 @@
                     162
                   ],
                   [
-                    2767,
-                    162
-                  ],
-                  [
-                    2851,
-                    162
-                  ],
-                  [
-                    3341,
+                    1700,
                     162
                   ]
                 ],
@@ -10141,15 +10049,7 @@
                     38
                   ],
                   [
-                    1271,
-                    38
-                  ],
-                  [
-                    1355,
-                    38
-                  ],
-                  [
-                    1845,
+                    1700,
                     38
                   ]
                 ],
@@ -10249,7 +10149,7 @@
             ]
           }
         ],
-        "kg": 16.35,
+        "kg": 12.03,
         "so_thanh": 4,
         "so_dai": 9,
         "ghi": [
@@ -10259,7 +10159,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối C1-B4 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 112 + bẻ 85 + quay ngang 293 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối C1-B4 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 112 + bẻ 85 + quay ngang 293 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-B1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -11445,7 +11346,7 @@
       "ten": "Dầm DG1-1 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.208,
-      "thep": 37.3,
+      "thep": 32.98,
       "vk": 3.12,
       "v3d": 0.208,
       "kl": [
@@ -11471,15 +11372,7 @@
                     162
                   ],
                   [
-                    6467,
-                    162
-                  ],
-                  [
-                    6551,
-                    162
-                  ],
-                  [
-                    7041,
+                    5400,
                     162
                   ]
                 ],
@@ -11501,15 +11394,7 @@
                     38
                   ],
                   [
-                    4971,
-                    38
-                  ],
-                  [
-                    5055,
-                    38
-                  ],
-                  [
-                    5545,
+                    5400,
                     38
                   ]
                 ],
@@ -11723,7 +11608,7 @@
             ]
           }
         ],
-        "kg": 37.3,
+        "kg": 32.98,
         "so_thanh": 4,
         "so_dai": 28,
         "ghi": [
@@ -11733,7 +11618,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -11743,7 +11629,7 @@
       "ten": "Dầm DG1-1 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -11761,7 +11647,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -11779,7 +11665,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -11939,7 +11825,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -11949,6 +11835,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -11959,7 +11846,7 @@
       "ten": "Dầm DG1-2 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.208,
-      "thep": 37.3,
+      "thep": 32.98,
       "vk": 3.12,
       "v3d": 0.208,
       "kl": [
@@ -11985,15 +11872,7 @@
                     162
                   ],
                   [
-                    6467,
-                    162
-                  ],
-                  [
-                    6551,
-                    162
-                  ],
-                  [
-                    7041,
+                    5400,
                     162
                   ]
                 ],
@@ -12015,15 +11894,7 @@
                     38
                   ],
                   [
-                    4971,
-                    38
-                  ],
-                  [
-                    5055,
-                    38
-                  ],
-                  [
-                    5545,
+                    5400,
                     38
                   ]
                 ],
@@ -12237,7 +12108,7 @@
             ]
           }
         ],
-        "kg": 37.3,
+        "kg": 32.98,
         "so_thanh": 4,
         "so_dai": 28,
         "ghi": [
@@ -12247,7 +12118,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -12257,7 +12129,7 @@
       "ten": "Dầm DG1-2 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -12275,7 +12147,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -12293,7 +12165,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -12453,7 +12325,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -12463,6 +12335,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C2 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -12473,7 +12346,7 @@
       "ten": "Dầm DG1-3 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.208,
-      "thep": 37.3,
+      "thep": 32.98,
       "vk": 3.12,
       "v3d": 0.208,
       "kl": [
@@ -12499,15 +12372,7 @@
                     162
                   ],
                   [
-                    6467,
-                    162
-                  ],
-                  [
-                    6551,
-                    162
-                  ],
-                  [
-                    7041,
+                    5400,
                     162
                   ]
                 ],
@@ -12529,15 +12394,7 @@
                     38
                   ],
                   [
-                    4971,
-                    38
-                  ],
-                  [
-                    5055,
-                    38
-                  ],
-                  [
-                    5545,
+                    5400,
                     38
                   ]
                 ],
@@ -12751,7 +12608,7 @@
             ]
           }
         ],
-        "kg": 37.3,
+        "kg": 32.98,
         "so_thanh": 4,
         "so_dai": 28,
         "ghi": [
@@ -12761,7 +12618,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -12771,7 +12629,7 @@
       "ten": "Dầm DG1-3 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -12789,7 +12647,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -12807,7 +12665,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -12967,7 +12825,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -12977,6 +12835,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -12987,7 +12846,7 @@
       "ten": "Dầm DG1-A 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -13005,7 +12864,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -13023,7 +12882,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -13183,7 +13042,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -13193,6 +13052,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -13203,7 +13063,7 @@
       "ten": "Dầm DG1-A 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 25.86,
+      "thep": 21.54,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -13229,15 +13089,7 @@
                     162
                   ],
                   [
-                    4467,
-                    162
-                  ],
-                  [
-                    4551,
-                    162
-                  ],
-                  [
-                    5041,
+                    3400,
                     162
                   ]
                 ],
@@ -13259,15 +13111,7 @@
                     38
                   ],
                   [
-                    2971,
-                    38
-                  ],
-                  [
-                    3055,
-                    38
-                  ],
-                  [
-                    3545,
+                    3400,
                     38
                   ]
                 ],
@@ -13415,7 +13259,7 @@
             ]
           }
         ],
-        "kg": 25.86,
+        "kg": 21.54,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -13425,7 +13269,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-A3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-A1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -13435,7 +13280,7 @@
       "ten": "Dầm DG1-B 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -13453,7 +13298,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -13471,7 +13316,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -13631,7 +13476,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -13641,6 +13486,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-B3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-B1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -13651,7 +13497,7 @@
       "ten": "Dầm DG1-B 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 25.86,
+      "thep": 21.54,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -13677,15 +13523,7 @@
                     162
                   ],
                   [
-                    4467,
-                    162
-                  ],
-                  [
-                    4551,
-                    162
-                  ],
-                  [
-                    5041,
+                    3400,
                     162
                   ]
                 ],
@@ -13707,15 +13545,7 @@
                     38
                   ],
                   [
-                    2971,
-                    38
-                  ],
-                  [
-                    3055,
-                    38
-                  ],
-                  [
-                    3545,
+                    3400,
                     38
                   ]
                 ],
@@ -13863,7 +13693,7 @@
             ]
           }
         ],
-        "kg": 25.86,
+        "kg": 21.54,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -13873,7 +13703,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-B3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-B3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-B1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -13883,7 +13714,7 @@
       "ten": "Dầm DG1-C 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 18.63,
+      "thep": 20.58,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -13901,7 +13732,7 @@
                 "d": 14,
                 "p": [
                   [
-                    1151,
+                    0,
                     162
                   ],
                   [
@@ -13919,7 +13750,7 @@
                 "d": 14,
                 "p": [
                   [
-                    -345,
+                    0,
                     38
                   ],
                   [
@@ -14079,7 +13910,7 @@
             ]
           }
         ],
-        "kg": 18.63,
+        "kg": 20.58,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -14089,6 +13920,7 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
+          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
           "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
@@ -14099,7 +13931,7 @@
       "ten": "Dầm DG1-C 200×200 — Dầm 200×200",
       "sl": 1,
       "bt": 0.128,
-      "thep": 25.86,
+      "thep": 21.54,
       "vk": 1.92,
       "v3d": 0.128,
       "kl": [
@@ -14125,15 +13957,7 @@
                     162
                   ],
                   [
-                    4467,
-                    162
-                  ],
-                  [
-                    4551,
-                    162
-                  ],
-                  [
-                    5041,
+                    3400,
                     162
                   ]
                 ],
@@ -14155,15 +13979,7 @@
                     38
                   ],
                   [
-                    2971,
-                    38
-                  ],
-                  [
-                    3055,
-                    38
-                  ],
-                  [
-                    3545,
+                    3400,
                     38
                   ]
                 ],
@@ -14311,7 +14127,7 @@
             ]
           }
         ],
-        "kg": 25.86,
+        "kg": 21.54,
         "so_thanh": 4,
         "so_dai": 17,
         "ghi": [
@@ -14321,7 +14137,8 @@
           "Lớp bê tông bảo vệ 25 mm"
         ],
         "bao": [
-          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
+          "Gối Cột C1-C3 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm.",
+          "Gối Cột C1-C1 200x200 (cot) hẹp: thép dưới Ø14 neo chữ U (thẳng 111 + bẻ 85 + quay ngang 294 ≥ Lan 490 mm) — Kết cấu kiểm."
         ]
       }
     },
@@ -17407,7 +17224,7 @@
           "Ống chờ xuyên sàn đặt sẵn trước khi đổ bê tông"
         ],
         "bao": [
-          "Sàn : lưới theo mặt sàn thật; neo vào dầm chưa dựng (đầu thanh cách mép 15 mm).",
+          "Sàn : lưới theo mặt sàn thật; chưa có gối bê tông sát mép (dầm, giằng, cột): đầu thanh cách mép 15 mm.",
           "Kiểm lớp thép theo sàn thật dày 100 mm: LƯỚI DƯỚI 13 thanh, tim cách ĐÁY sàn 18–24 mm; KHÔNG vẽ lớp trên (bác chọn chỉ lưới dưới). Lưới dưới bị bê tông che: bật X-ray (hoặc ẩn tag bê tông) để thấy."
         ]
       }
@@ -17521,7 +17338,7 @@
           "Ống chờ xuyên sàn đặt sẵn trước khi đổ bê tông"
         ],
         "bao": [
-          "Sàn : lưới theo mặt sàn thật; neo vào dầm chưa dựng (đầu thanh cách mép 15 mm).",
+          "Sàn : lưới theo mặt sàn thật; chưa có gối bê tông sát mép (dầm, giằng, cột): đầu thanh cách mép 15 mm.",
           "Kiểm lớp thép theo sàn thật dày 100 mm: LƯỚI DƯỚI 5 thanh, tim cách ĐÁY sàn 18–24 mm; KHÔNG vẽ lớp trên (bác chọn chỉ lưới dưới). Lưới dưới bị bê tông che: bật X-ray (hoặc ẩn tag bê tông) để thấy."
         ]
       }
@@ -17705,7 +17522,7 @@
           "Ống chờ xuyên sàn đặt sẵn trước khi đổ bê tông"
         ],
         "bao": [
-          "Sàn : lưới theo mặt sàn thật; neo vào dầm chưa dựng (đầu thanh cách mép 15 mm).",
+          "Sàn : lưới theo mặt sàn thật; chưa có gối bê tông sát mép (dầm, giằng, cột): đầu thanh cách mép 15 mm.",
           "Kiểm lớp thép theo sàn thật dày 100 mm: LƯỚI DƯỚI 10 thanh, tim cách ĐÁY sàn 18–24 mm; KHÔNG vẽ lớp trên (bác chọn chỉ lưới dưới). Lưới dưới bị bê tông che: bật X-ray (hoặc ẩn tag bê tông) để thấy."
         ]
       }
@@ -17716,7 +17533,7 @@
       "ten": "Sàn Nắp bể BTCT 100 dày 100 — Sàn chữ nhật dày 100 mm",
       "sl": 1,
       "bt": 0.36,
-      "thep": 8.69,
+      "thep": 8.74,
       "vk": 4.36,
       "v3d": 0.36,
       "kl": [
@@ -18019,7 +17836,11 @@
                 "p": [
                   [
                     1750,
-                    15
+                    -185
+                  ],
+                  [
+                    1750,
+                    -185
                   ],
                   [
                     1750,
@@ -18034,7 +17855,7 @@
             ]
           }
         ],
-        "kg": 8.69,
+        "kg": 8.74,
         "so_thanh": 21,
         "so_dai": 0,
         "ghi": [
@@ -18043,7 +17864,7 @@
           "Ống chờ xuyên sàn đặt sẵn trước khi đổ bê tông"
         ],
         "bao": [
-          "Sàn : lưới theo mặt sàn thật; neo vào dầm chưa dựng (đầu thanh cách mép 15 mm).",
+          "Sàn : lưới theo mặt sàn thật; neo vào gối bê tông Lan = 35d (QD-101): 0 đầu thanh thẳng đủ Lan, 2 đầu thẳng tới cách mặt xa gối 15 mm rồi bẻ trong gối; 82 đầu ở mép tự do (không gối) dừng cách mép 15 mm.",
           "Kiểm lớp thép theo sàn thật dày 100 mm: LƯỚI DƯỚI 21 thanh, tim cách ĐÁY sàn 18–24 mm; KHÔNG vẽ lớp trên (bác chọn chỉ lưới dưới). Lưới dưới bị bê tông che: bật X-ray (hoặc ẩn tag bê tông) để thấy."
         ]
       }
@@ -19290,12 +19111,12 @@
         },
         {
           "ten": "Tô 2 mặt (đã trừ phần giáp cấu kiện và phần đã vẽ lớp Tô tường)",
-          "kl": 5.4998,
+          "kl": 5.4897,
           "dv": "m²"
         },
         {
           "ten": "Bả matit + sơn nước trong nhà (1 lót, 2 phủ) — diện tích tô 2 mặt trừ phần ốp gạch",
-          "kl": 5.4998,
+          "kl": 5.4897,
           "dv": "m²"
         }
       ]
@@ -19803,12 +19624,12 @@
         },
         {
           "ten": "Tô 2 mặt (đã trừ phần giáp cấu kiện và phần đã vẽ lớp Tô tường)",
-          "kl": 2.705,
+          "kl": 2.69,
           "dv": "m²"
         },
         {
           "ten": "Bả matit + sơn nước trong nhà (1 lót, 2 phủ) — diện tích tô 2 mặt trừ phần ốp gạch",
-          "kl": 2.705,
+          "kl": 2.69,
           "dv": "m²"
         }
       ]
@@ -19830,12 +19651,12 @@
         },
         {
           "ten": "Tô 2 mặt (đã trừ phần giáp cấu kiện và phần đã vẽ lớp Tô tường)",
-          "kl": 1.515,
+          "kl": 1.5,
           "dv": "m²"
         },
         {
           "ten": "Bả matit + sơn nước trong nhà (1 lót, 2 phủ) — diện tích tô 2 mặt trừ phần ốp gạch",
-          "kl": 1.515,
+          "kl": 1.5,
           "dv": "m²"
         }
       ]
@@ -19857,12 +19678,12 @@
         },
         {
           "ten": "Tô 2 mặt (đã trừ phần giáp cấu kiện và phần đã vẽ lớp Tô tường)",
-          "kl": 3.35,
+          "kl": 3.3,
           "dv": "m²"
         },
         {
           "ten": "Bả matit + sơn nước trong nhà (1 lót, 2 phủ) — diện tích tô 2 mặt trừ phần ốp gạch",
-          "kl": 3.35,
+          "kl": 3.3,
           "dv": "m²"
         }
       ]
